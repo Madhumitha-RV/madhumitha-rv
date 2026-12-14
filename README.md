@@ -21,7 +21,7 @@ Welcome to my GitHub profile! I am a **Computer Science and Design Undergraduate
 ---
 
 ### 🏆 Certifications & Achievements
-You can view all of my verified certificates in **[this Google Drive folder](PASTE_YOUR_GOOGLE_DRIVE_FOLDER_LINK_HERE)**.
+You can view all of my verified certificates in **[this Google Drive folder](https://drive.google.com/drive/folders/1W0wYJSNo6ut0nul3f1_eLw0d2FSQ3uLA)**.
 
 - **MongoDB 2026 Skillathon** – Completed Modules 1–5 & Final Certification
 - **Internship Certificate** – Amrutanjan HealthCare Pvt Limited 
