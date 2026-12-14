@@ -8,7 +8,7 @@ Welcome to my GitHub profile! I am a **Computer Science and Design Undergraduate
 - 🎓 **Education:** B.E. in Computer Science and Design at Rajalakshmi Engineering College
 - 💻 **Focus Areas:** Full-Stack Web Development, Frontend Engineering, and Artificial Intelligence
 - 🌱 **Interests:** Hackathons, UI/UX Design, Database Management, and Building Real-World Software Projects
-- 📫 **Reach Me At:** madhumithaxrv@gmail.com | https://www.linkedin.com/in/madhumitha-r-v-1b7318318?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 📫 **Reach Me At:** madhumithaxrv@gmail.com | https://www.linkedin.com/in/madhumitha-r-v-1b7318318?utm_source=share_via&utm_content=profile&utm_medium=member_android | https://leetcode.com/u/MADHUMITHA_RV/
 
 ---
 
